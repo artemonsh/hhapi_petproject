@@ -1,6 +1,6 @@
 ## Получение Python Backend вакансий через API hh.ru
 
-Скрипт автоматически забирает информацию обо всех вакансиях по вакансиям на Python Backend по запросу
+Скрипт автоматически забирает информацию обо всех вакансиях по вакансиям на Python Backend через API hh.ru по запросу
 ```
 django OR fastapi OR aiohttp OR litestar OR flask
 ```
